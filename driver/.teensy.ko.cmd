@@ -1,0 +1,1 @@
+cmd_/home/rtslab1/Documents/group03/devices/driver/teensy.ko := ld -r -m elf_x86_64 -z max-page-size=0x200000 -T ./scripts/module-common.lds --build-id  -o /home/rtslab1/Documents/group03/devices/driver/teensy.ko /home/rtslab1/Documents/group03/devices/driver/teensy.o /home/rtslab1/Documents/group03/devices/driver/teensy.mod.o ;  true

@@ -1,0 +1,5 @@
+#!/bin/bash
+#Copy the arduino installation folder from the /home/labor/installation to the user folder for the usb driver laboratory.
+
+mkdir installation
+cp -r ~/Installation/arduino-1.0.5 ./installation
